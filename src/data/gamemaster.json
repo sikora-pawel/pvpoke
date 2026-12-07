@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-03 14:55:11",
+    "timestamp": "2026-12-06 22:41:58",
     "id": "gamemaster",
     "title": "Default",
     "settings": {
@@ -336,7 +336,7 @@
                 {
                     "filterType": "id",
                     "name": "Species",
-                    "values": ["empoleon", "corviknight", "tinkaton", "tinkatuff", "mawile", "mimikyu", "cramorant", "carbink", "morpeko_full_belly"]
+                    "values": ["empoleon", "corviknight", "tinkaton", "tinkatuff", "mawile", "mimikyu", "cramorant", "carbink", "morpeko_full_belly", "clefable", "lanturn", "skarmory", "pyukumuku", "sandslash_alolan"]
                 }
             ]
         },
@@ -442,6 +442,22 @@
             "excludeLowPokemon": true,
             "partySize": 3,
             "presetOnly": true
+        },
+        {
+            "name": "mountain",
+            "title": "Mountain Cup",
+            "include": [
+                {
+                    "filterType": "type",
+                    "values": ["ground", "ice", "rock", "steel"]
+                }
+            ],
+            "exclude": [
+                {
+                    "filterType": "tag",
+                    "values": ["mega"]
+                }
+            ]
         },
         {
             "name": "premier",
@@ -613,6 +629,16 @@
             "showFormat": true,
             "showMeta": true,
             "rules": ["No CP limit.", "Mega Evolutions are eligible."]
+        },
+        {
+            "title": "Mountain Cup",
+            "cup": "mountain",
+            "cp": 1500,
+            "meta": "mountain",
+            "showCup": true,
+            "showFormat": true,
+            "showMeta": true,
+            "rules": ["Pokemon must be at or below 1, 500 CP to enter.", "Only Rock-, Ground-, Ice-, and Steel-type Pok\u00e9mon are eligible."]
         },
         {
             "title": "Battle Frontier (Spectral)",
