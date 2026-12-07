@@ -69,6 +69,21 @@ $formats = array (
   ),
   4 => 
   array (
+    'title' => 'Mountain Cup',
+    'cup' => 'mountain',
+    'cp' => 1500,
+    'meta' => 'mountain',
+    'showCup' => true,
+    'showFormat' => true,
+    'showMeta' => true,
+    'rules' => 
+    array (
+      0 => 'Pokemon must be at or below 1,500 CP to enter.',
+      1 => 'Only Rock-, Ground-, Ice-, and Steel-type Pokémon are eligible.',
+    ),
+  ),
+  5 => 
+  array (
     'title' => 'Battle Frontier (Spectral)',
     'cup' => 'spectral',
     'cp' => 1500,
@@ -77,7 +92,7 @@ $formats = array (
     'showFormat' => true,
     'showMeta' => true,
   ),
-  5 => 
+  6 => 
   array (
     'title' => 'Battle Frontier (Cauldron)',
     'cup' => 'cauldron',
@@ -87,7 +102,7 @@ $formats = array (
     'showFormat' => true,
     'showMeta' => true,
   ),
-  6 => 
+  7 => 
   array (
     'title' => 'Battle Frontier (Master)',
     'cup' => 'battlefrontiermaster',
@@ -97,7 +112,7 @@ $formats = array (
     'showFormat' => true,
     'showMeta' => true,
   ),
-  7 => 
+  8 => 
   array (
     'title' => 'Devon Fable Cup',
     'cup' => 'fable',
@@ -107,7 +122,7 @@ $formats = array (
     'showFormat' => true,
     'showMeta' => true,
   ),
-  8 => 
+  9 => 
   array (
     'title' => 'Gymbreakers Invitational Season 7',
     'cup' => 'gymbreakers',
@@ -117,7 +132,7 @@ $formats = array (
     'showFormat' => true,
     'showMeta' => true,
   ),
-  9 => 
+  10 => 
   array (
     'title' => 'Master Premier Cup',
     'cup' => 'premier',
@@ -133,7 +148,7 @@ $formats = array (
       1 => 'Legendary Pokémon, Mythical Pokémon, and Ultra Beasts are not eligible.',
     ),
   ),
-  10 => 
+  11 => 
   array (
     'title' => 'Little Cup',
     'cup' => 'little',
@@ -143,7 +158,7 @@ $formats = array (
     'showFormat' => false,
     'showMeta' => false,
   ),
-  11 => 
+  12 => 
   array (
     'title' => 'Catch Cup',
     'cup' => 'catch',
@@ -153,7 +168,7 @@ $formats = array (
     'showFormat' => false,
     'showMeta' => false,
   ),
-  12 => 
+  13 => 
   array (
     'title' => 'Custom',
     'cup' => 'custom',
