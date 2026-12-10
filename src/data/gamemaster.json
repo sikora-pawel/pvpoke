@@ -184,7 +184,7 @@
         },
         {
             "name": "copadiluvio",
-            "title": "Battle Frontier (Copa Dilúvio)",
+            "title": "Battle Frontier (Copa Dil\u00favio)",
             "include": [
                 {
                     "filterType": "type",
@@ -679,7 +679,7 @@
             "showCup": true,
             "showFormat": true,
             "showMeta": true,
-            "rules": ["Pokemon must be at or below 1, 500 CP to enter.", "Only Rock-,  Ground-,  Ice-,  and Steel-type Pokémon are eligible."]
+            "rules": ["Pokemon must be at or below 1, 500 CP to enter.", "Only Rock-, Ground-, Ice-, and Steel-type Pok\u00e9mon are eligible."]
         },
         {
             "title": "EUIC 2027 Championship Series Cup",
@@ -689,7 +689,7 @@
             "showCup": true,
             "showFormat": true,
             "showMeta": true,
-            "rules": ["Pokemon must be at or below 1, 500 CP to enter.", "Only Electric-,  Rock-,  Poison-,  Ice-,  and Dark-type Pokémon are eligible.", "Grass-,  Ground-,  Fighting-,  Steel-,  and Fairy-type Pokémon are not eligible.", "The following Pokémon are not allowed: Nidorina,  Grimer,  Lanturn,  Magcargo,  Sableye,  Mega Sableye,  Pachirisu,  Drapion,  Crustle,  Pachirisu,  Malamar,  Mega Malamar,  Dragalge,  Charjabug,  Minior,  Carkol,  Coalossal"]
+            "rules": ["Pokemon must be at or below 1, 500 CP to enter.", "Only Electric-, Rock-, Poison-, Ice-, and Dark-type Pok\u00e9mon are eligible.", "Grass-, Ground-, Fighting-, Steel-, and Fairy-type Pok\u00e9mon are not eligible.", "The following Pok\u00e9mon are not allowed: Nidorina, Grimer, Lanturn, Magcargo, Sableye, Mega Sableye, Pachirisu, Drapion, Crustle, Pachirisu, Malamar, Mega Malamar, Dragalge, Charjabug, Minior, Carkol, Coalossal"]
         },
         {
             "title": "Battle Frontier (Spectral)",
@@ -745,7 +745,7 @@
             "showFormat": false,
             "showMeta": true,
             "hideRankings": true,
-            "rules": ["No CP limit.", "Legendary Pokémon,  Mythical Pokémon,  and Ultra Beasts are not eligible."]
+            "rules": ["No CP limit.", "Legendary Pok\u00e9mon, Mythical Pok\u00e9mon, and Ultra Beasts are not eligible."]
         },
         {
             "title": "Little Cup",
@@ -39627,7 +39627,8 @@
             "formChange": {
                 "type": "set",
                 "trigger": "none",
-                "resetOnSwitch": false
+                "resetOnSwitch": false,
+                "alternativeFormId": "mimikyu"
             },
             "buddyDistance": 5,
             "thirdMoveCost": 50000,
