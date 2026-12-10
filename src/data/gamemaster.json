@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-06 22:41:58",
+    "timestamp": "2026-12-09 22:25:38",
     "id": "gamemaster",
     "title": "Default",
     "settings": {
@@ -245,6 +245,30 @@
             "exclude": []
         },
         {
+            "name": "euic2027",
+            "title": "EUIC 2027 Championship Series Cup",
+            "link": "https://www.pokemon.com/us/news/registration-for-the-2027-europe-international-championships-opens-soon",
+            "include": [
+                {
+                    "filterType": "type",
+                    "name": "Type",
+                    "values": ["dark", "electric", "ice", "poison", "rock"]
+                }
+            ],
+            "exclude": [
+                {
+                    "filterType": "type",
+                    "name": "Type",
+                    "values": ["fairy", "fighting", "grass", "ground", "steel"]
+                },
+                {
+                    "filterType": "id",
+                    "name": "Species",
+                    "values": ["nidorina", "grimer", "lanturn", "magcargo", "sableye", "sableye_mega", "pachirisu", "drapion", "crustle", "malamar", "malamar_mega", "dragalge", "minior_core", "charjabug", "carkol", "coalossal"]
+                }
+            ]
+        },
+        {
             "name": "fable",
             "title": "Fable Cup",
             "link": "https://devon.gg/",
@@ -460,6 +484,23 @@
             ]
         },
         {
+            "name": "paw",
+            "title": "Paw Cup",
+            "link": "https://devon.gg/",
+            "include": [
+                {
+                    "filterType": "id",
+                    "name": "Species",
+                    "values": ["arcanine", "arcanine_hisuian", "arcanine_shadow", "boltund", "dachsbun", "delcatty", "delphox", "delphox_shadow", "entei", "entei_shadow", "espeon", "flareon", "furfrou", "glaceon", "granbull", "granbull_shadow", "houndoom", "houndoom_mega", "houndoom_shadow", "houndstone", "incineroar", "jolteon", "leafeon", "liepard", "liepard_shadow", "litleo", "luxray", "luxray_shadow", "lycanroc_dusk", "lycanroc_midday", "lycanroc_midnight", "mabosstiff", "manectric", "manectric_mega", "manectric_shadow", "meowscarada", "meowstic", "meowstic_female", "mightyena", "mightyena_shadow", "perrserker", "persian", "persian_alolan", "persian_shadow", "purugly", "purugly_shadow", "pyroar", "skuntank", "skuntank_shadow", "slurpuff", "stoutland", "suicune", "suicune_shadow", "sylveon", "umbreon", "vaporeon", "zangoose", "zeraora", "zoroark", "zoroark_hisuian"]
+                }
+            ],
+            "exclude": [],
+            "overrides": [],
+            "league": 1500,
+            "useDefaultMovesets": 1,
+            "excludeLowPokemon": 1
+        },
+        {
             "name": "premier",
             "title": "Premier Cup",
             "include": [],
@@ -641,6 +682,16 @@
             "rules": ["Pokemon must be at or below 1, 500 CP to enter.", "Only Rock-, Ground-, Ice-, and Steel-type Pok\u00e9mon are eligible."]
         },
         {
+            "title": "EUIC 2027 Championship Series Cup",
+            "cup": "euic2027",
+            "cp": 1500,
+            "meta": "euic2027",
+            "showCup": true,
+            "showFormat": true,
+            "showMeta": true,
+            "rules": ["Pokemon must be at or below 1, 500 CP to enter.", "Only Electric-, Rock-, Poison-, Ice-, and Dark-type Pok\u00e9mon are eligible.", "Grass-, Ground-, Fighting-, Steel-, and Fairy-type Pok\u00e9mon are not eligible.", "The following Pok\u00e9mon are not allowed: Nidorina, Grimer, Lanturn, Magcargo, Sableye, Mega Sableye, Pachirisu, Drapion, Crustle, Pachirisu, Malamar, Mega Malamar, Dragalge, Charjabug, Minior, Carkol, Coalossal"]
+        },
+        {
             "title": "Battle Frontier (Spectral)",
             "cup": "spectral",
             "cp": 1500,
@@ -668,10 +719,10 @@
             "showMeta": true
         },
         {
-            "title": "Devon Fable Cup",
-            "cup": "fable",
+            "title": "Devon Paw Cup",
+            "cup": "paw",
             "cp": 1500,
-            "meta": "fable",
+            "meta": "paw",
             "showCup": true,
             "showFormat": true,
             "showMeta": true
@@ -8996,6 +9047,7 @@
                 "cp2500": [50, 3, 15, 15],
                 "cp2500l40": [40, 15, 15, 15]
             },
+            "nicknames": ["buzz"],
             "level25CP": 1417,
             "tags": ["shadoweligible"],
             "buddyDistance": 5,
@@ -9025,9 +9077,11 @@
                 "cp2500": [46.5, 12, 15, 15],
                 "cp2500l40": [40, 15, 15, 15]
             },
+            "nicknames": ["buzz"],
             "tags": ["shadow"],
             "buddyDistance": 5,
             "thirdMoveCost": 75000,
+            "searchPriority": 4,
             "released": true,
             "family": {
                 "id": "FAMILY_ELECTABUZZ",
@@ -18273,6 +18327,32 @@
                 "cp1500": [28.5, 5, 13, 15],
                 "cp2500": [50, 15, 15, 15]
             },
+            "buddyDistance": 1,
+            "thirdMoveCost": 10000,
+            "released": true,
+            "family": {
+                "id": "FAMILY_GULPIN",
+                "parent": "gulpin"
+            }
+        },
+        {
+            "dex": 317,
+            "speciesName": "Swalot",
+            "speciesId": "swalotm",
+            "baseStats": {
+                "atk": 140,
+                "def": 159,
+                "hp": 225
+            },
+            "types": ["poison", "none"],
+            "fastMoves": ["INFESTATION", "ROCK_SMASH", "MUD_SHOT"],
+            "chargedMoves": ["GUNK_SHOT", "ICE_BEAM", "SLUDGE_BOMB", "ACID_SPRAY", "SLUDGE"],
+            "defaultIVs": {
+                "cp500": [9.5, 6, 15, 11],
+                "cp1500": [28.5, 5, 13, 15],
+                "cp2500": [50, 15, 15, 15]
+            },
+            "tags": ["duplicate", "duplicateeuic"],
             "buddyDistance": 1,
             "thirdMoveCost": 10000,
             "released": true,
@@ -31872,6 +31952,7 @@
                 "cp1500": [35.5, 4, 14, 15],
                 "cp2500": [50, 15, 15, 15]
             },
+            "searchPriority": 3,
             "buddyDistance": 1,
             "thirdMoveCost": 10000,
             "released": true,
@@ -41151,6 +41232,7 @@
                 "cp1500": [26, 4, 9, 15],
                 "cp2500": [50, 15, 15, 15]
             },
+            "searchPriority": 2,
             "buddyDistance": 1,
             "thirdMoveCost": 50000,
             "released": true,
