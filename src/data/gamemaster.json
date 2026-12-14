@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-09 22:25:38",
+    "timestamp": "2026-12-13 21:54:36",
     "id": "gamemaster",
     "title": "Default",
     "settings": {
@@ -378,6 +378,29 @@
             "presetOnly": true
         },
         {
+            "name": "holiday",
+            "title": "Holiday Cup",
+            "include": [
+                {
+                    "filterType": "type",
+                    "values": ["grass", "normal", "ice", "ghost", "flying", "electric"]
+                }
+            ],
+            "exclude": [
+                {
+                    "filterType": "tag",
+                    "values": ["mega"]
+                },
+                {
+                    "filterType": "id",
+                    "values": ["smeargle", "articuno", "celebi", "ho_oh", "hoopa", "lugia", "moltres", "rayquaza", "regice", "regieleki", "regigigas", "shaymin", "shaymin_sky", "zapdos", "morpeko_full_belly"],
+                    "leagues": [500]
+                }
+            ],
+            "partySize": 3,
+            "presetOnly": true
+        },
+        {
             "name": "laic2027",
             "title": "LAIC 2027 Championship Series Cup",
             "link": "https://laic.gg/competitor_info/pokemon_go/",
@@ -680,6 +703,16 @@
             "showFormat": true,
             "showMeta": true,
             "rules": ["Pokemon must be at or below 1, 500 CP to enter.", "Only Rock-, Ground-, Ice-, and Steel-type Pok\u00e9mon are eligible."]
+        },
+        {
+            "title": "Holiday Cup",
+            "cup": "holiday",
+            "cp": 1500,
+            "meta": "holiday",
+            "showCup": true,
+            "showFormat": true,
+            "showMeta": true,
+            "rules": ["Pokemon must be at or below 1, 500 CP to enter.", "Only Normal-, Grass-, Electric-, Flying-, Ice-, and Ghost-type Pok\u00e9mon are eligible."]
         },
         {
             "title": "EUIC 2027 Championship Series Cup",
