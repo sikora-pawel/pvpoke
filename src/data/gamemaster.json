@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-24 17:14:30",
+    "timestamp": "2026-12-29 16:04:49",
     "id": "gamemaster",
     "title": "Default",
     "settings": {
@@ -316,6 +316,26 @@
                 }
             ],
             "exclude": [
+                {
+                    "filterType": "tag",
+                    "values": ["mega"]
+                }
+            ]
+        },
+        {
+            "name": "fighting",
+            "title": "Fighting Cup",
+            "include": [
+                {
+                    "filterType": "type",
+                    "values": ["fighting"]
+                }
+            ],
+            "exclude": [
+                {
+                    "filterType": "type",
+                    "values": ["ghost", "flying", "psychic"]
+                },
                 {
                     "filterType": "tag",
                     "values": ["mega"]
@@ -700,14 +720,14 @@
             "rules": ["No CP limit.", "Mega Evolutions are eligible."]
         },
         {
-            "title": "Holiday Cup",
-            "cup": "holiday",
+            "title": "Fighting Cup",
+            "cup": "fighting",
             "cp": 1500,
-            "meta": "holiday",
+            "meta": "fighting",
             "showCup": true,
             "showFormat": true,
             "showMeta": true,
-            "rules": ["Pokemon must be at or below 1, 500 CP to enter.", "Only Normal-, Grass-, Electric-, Flying-, Ice-, and Ghost-type Pok\u00e9mon are eligible."]
+            "rules": ["Pokemon must be at or below 1, 500 CP to enter.", "Only Fighting-type Pok\u00e9mon are eligible.", "Flying-, Psychic-, and Ghost-type Pok\u00e9mon are not eligible."]
         },
         {
             "title": "EUIC 2027 Championship Series Cup",
